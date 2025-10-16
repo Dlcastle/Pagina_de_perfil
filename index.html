@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Perfil</h1>
+        <nav class="nav_bar">
+            <a href="#">Inicio</a>
+            <a href="#">Mi Perfil</a>
+            <a href="#">Encontrar conexiones</a>
+            <button class="log_out"> Cerrar sesión </button>
+        </nav>
+    </header>
+    <main class="main">
+        <div class="col_izquierda">
+            <section class="tarjeta">
+                <div class="header_tarjeta">
+                    <img class="foto_perfil" src="./imgs/perfil.jpg" alt="Imagen de perfil">
+                </div>
+                <div class="content_tarjeta">
+                    <h2 class="user_name">Dominique Del Castillo</h2>
+                    <p class="user_home">Santiago, Chile</p>
+                    <p class="user_desc">Ingeniera Civil Eléctrica | Procesamiento de señales | Desarrollo de software<p>
+                    <p class="user_desc">He trabajado en proyectos de procesamiento de imágenes médicas, detección de objetos con YOLO y desarrollo de herramientas interactivas con Python.
+                    Actualmente, busco integrar mis conocimientos en visión por computador con el desarrollo de aplicaciones completas y eficientes.</p>
+                    <button class="user_edit"> <ion-icon name="cog-outline"></ion-icon> Edit profile </button>
+                </div>
+            </section>
+            <section class="tarjeta" id="education">
+                <h3>Education</h3>
+                <p class="edu_descripcion">Pontificia Universidad Católica de Chile</p>
+                <p class="edu_descripcion"> Marzo 2020 - Julio 2025 </p>
+                <p class="edu_descripcion"> Ingeniería Civil Eléctrica</p>
+            </section>
+        </div>
+        <div class="col_derecha">
+            <section class="tarjeta" id="solicitudes">
+                <h3>Solicitudes de conexión (2)</h3>
+                <div>
+                    <img src="https://i.pravatar.cc/50?img=1" alt="Imagen perfil solicitudes 1">
+                    <p> Kai Schröder</p>
+                    <button class="aceptar"><ion-icon name="checkmark-circle-outline"></ion-icon></button>
+                    <button class="rechazar"><ion-icon name="close-circle-outline"></ion-icon></button>
+                </div>
+                <div>
+                    <img src="https://i.pravatar.cc/50?img=30" alt="Imagen perfil 1 solicitudes 2">
+                    <p> Amira El-Masry</p>
+                    <button class="aceptar"><ion-icon name="checkmark-circle-outline"></ion-icon></button>
+                    <button class="rechazar"><ion-icon name="close-circle-outline"></ion-icon></button>
+                </div>
+            </section>
+            
+            <section class="tarjeta" id="conections">
+                <h3>Tus conexiones (500+)</h3>
+                <div>
+                    <img src="https://i.pravatar.cc/50?img=2" alt="Imagen perfil 1">
+                    <p>Adrien Desplatz</p>
+                </div>
+                <div>
+                    <img src="https://i.pravatar.cc/50?img=4" alt="Imagen perfil 2">
+                    <p>Aarav Patel</p>
+                </div>
+                <div>
+                    <img src="https://i.pravatar.cc/50?img=5" alt="Imagen perfil 3">
+                    <p>Lina Kovacevic</p>
+                </div>
+                <div>
+                    <img src="https://i.pravatar.cc/50?img=13" alt="Imagen perfil 4">
+                    <p>Mateo Hernández</p>
+                </div>
+                <div>
+                    <img src="https://i.pravatar.cc/50?img=10" alt="Imagen perfil 5">
+                    <p>Yuna Kim</p>
+                </div>
+                <div>
+                    <img src="https://i.pravatar.cc/50?img=33" alt="Imagen perfil 6">
+                    <p>Liam O'Brien</p>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>   
+</body>
+</html>
